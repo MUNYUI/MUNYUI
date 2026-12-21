@@ -8,25 +8,13 @@ Hi, I'm Loise, a multi-skilled web developer and designer based in Nairobi, Keny
 
 ### Languages
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,php,python&perline=6&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,php,python&perline=6&theme=light">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python&perline=6" alt="HTML, CSS, JavaScript, TypeScript, PHP and Python">
-  </picture>
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python&perline=6" width="329" height="48" alt="HTML, CSS, JavaScript, TypeScript, PHP and Python">
 
 I also write SQL for databases.
 
 ### Tools
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,postgres,wordpress,git,github,figma,vscode,azure&perline=11&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,postgres,wordpress,git,github,figma,vscode,azure&perline=11&theme=light">
-    <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,postgres,wordpress,git,github,figma,vscode,azure&perline=11" alt="React, Vite, Tailwind CSS, Node.js, PostgreSQL, WordPress, Git, GitHub, Figma, VS Code and Azure">
-  </picture>
-</p>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,postgres,wordpress,git,github,figma,vscode,azure&perline=11" width="610" height="48" alt="React, Vite, Tailwind CSS, Node.js, PostgreSQL, WordPress, Git, GitHub, Figma, VS Code and Azure">
 
 I also use Power BI, Canva, Jira, Asana, Microsoft Office and Windows Server.
 
