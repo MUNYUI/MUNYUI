@@ -4,7 +4,7 @@
 
 ### About
 
-Hi, I'm Loise, a multi-skilled web developer and designer based in Nairobi, Kenya. I have 3 years of experience across web development, design, data management, IT systems, virtual assistance and digital content creation.
+Hi, I'm Loise Nduta, a multi-skilled web developer and designer based in Nairobi, Kenya. I build custom-coded and WordPress websites with HTML, CSS, JavaScript and React, design interfaces and prototypes in Figma, and work with data and systems. I have 3 years of experience across web development, design, data management, IT systems, virtual assistance and digital content creation.
 
 ### Languages
 
