@@ -4,7 +4,8 @@
 
 ### About
 
-Hi, I'm Loise, a designer and developer based in Nairobi, Kenya. I design interfaces and prototypes in Figma, and I build websites in WordPress and in code with HTML, CSS, JavaScript and React. My work also covers user research, website content and workflow automation, so I can take a project from the first questions to a live site. I have 3 years of experience across design, web development, data management, IT systems and virtual assistance.
+Hi, I'm Loise, a designer and developer based in Nairobi, Kenya. I design and build websites, mostly in WordPress, and I code with HTML, CSS, JavaScript and React when a project calls for it. My work also covers user research, website content and workflow automation, so I can take a project from the first questions to a live site. I have 3 years of experience across design, web development, data management, IT systems and virtual assistance.
+
 ### Languages
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python&perline=6" width="329" height="48" alt="HTML, CSS, JavaScript, TypeScript, PHP and Python">
