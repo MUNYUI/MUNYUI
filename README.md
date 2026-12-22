@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Loise Nduta, Web Developer & Digital Solutions Specialist. Web, design, AI and systems." width="100%">
+  <img src="assets/banner.png" alt="Tech, design & systems. Designer & Developer. UI/UX, Research, Content, Automation." width="100%">
 </p>
 
 ### About
